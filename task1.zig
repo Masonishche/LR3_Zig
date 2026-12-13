@@ -10,7 +10,7 @@ pub fn main() !void {
 
     const n: usize = 10;
     const arr = try allocator.alloc(i32, n);
-    // defer allocator.free(arr);   // ВИПРАВЛЕННЯ: розкоментуйте цей рядок
+    // defer allocator.free(arr);  
 
     var sum: i64 = 0;
     for (arr, 0..) |*x, i| {
